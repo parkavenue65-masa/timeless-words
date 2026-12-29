@@ -1,0 +1,12 @@
+body{margin:0;background:#090f17;color:#f4efe4;font:17px/1.9 "Hiragino Mincho ProN","Yu Mincho",Georgia,serif}
+main{max-width:720px;margin:auto;padding:48px 24px 72px}
+h1{font-size:26px;font-weight:400;letter-spacing:.08em;color:#efd7a4;margin:12px 0 8px}
+h1 small{display:block;font-size:17px;letter-spacing:.02em;color:#a9adb3;margin-top:6px}
+h2{font-size:19px;font-weight:400;color:#efd7a4;margin:36px 0 8px;padding-bottom:6px;border-bottom:1px solid #2a3644}
+h3{font-size:17px;font-weight:400;color:#efd7a4;margin:24px 0 4px}
+p,li{color:#f4efe4}small,.muted{color:#a9adb3;font-size:14px}
+a{color:#efd7a4}
+table{border-collapse:collapse;width:100%;font-size:15px}td,th{border-top:1px solid #2a3644;padding:8px;text-align:left;vertical-align:top}
+.icon{display:block;border-radius:22px;margin:0 auto}
+.hero{text-align:center}.lead{text-align:left;margin-top:20px}
+.mail{font-size:19px}.links,.back{font-size:15px;margin-top:40px}.back{margin-top:0}
